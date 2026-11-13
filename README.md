@@ -1,19 +1,4 @@
-# Krasnaya Stal · Acer Roig (Красная Сталь)
-**Enciclopèdia Històrica i Catàleg de Maquetes 1:35 de Tancs Soviètics (1917–1991)**
-
-Projecte desenvolupat per al **Mòdul 0373 – Llenguatges de marques i sistemes de gestió d'informació** (Activitat `A1 - Pj1. Projecte Web`).
-
----
-
-## 1. Contextualització del Projecte
-* **Temàtica:** Portal web d'una empresa russa fictícia especialitzada en la divulgació històrica i el modelisme militar estàtic, centrada exclusivament en els carros de combat soviètics des de la Revolució d'Octubre (1917) fins a la dissolució de l'URSS (1991).
-* **Objectiu:** Oferir un doble servei: una enciclopèdia tècnica rigorosa sobre 23 models emblemàtics i la venda de les seves respectives maquetes a escala `1:35` per muntar i col·leccionar.
-* **Públic destinatari:** Entusiastes de la història militar, estudiants, col·leccionistes i aficionats al modelisme a escala.
-
----
-
-## 2. Estructura de Carpetes i Fitxers
-
+# Красная Сталь
 ```text
 Pj1_Projecte_Alex_Jurado/
 ├── index.html          # Pàgina d'inici: presentació del projecte i models destacats
