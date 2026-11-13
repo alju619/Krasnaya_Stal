@@ -6,7 +6,6 @@ Pj1_Projecte_Alex_Jurado/
 ├── nosaltres.html      # Sobre nosaltres: història de l'empresa, metodologia i arxiu documental
 ├── contacte.html       # Contacte: formulari d'atenció al col·leccionista amb consentiment RGPD
 ├── privadesa.html      # Text legal: política de privadesa, tractament de dades i ús de galetes
-├── README.md           # Documentació tècnica i estructura del projecte
 ├── css/
 │   └── estils.css      # Full d'estils extern únic, amb disseny responsive i variables CSS
 └── img/
