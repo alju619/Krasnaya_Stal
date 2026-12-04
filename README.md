@@ -13,6 +13,7 @@ Pj1_Projecte_Alex_Jurado/
 │       ├── t34-85.jpg      # Fotografia del tanc mitjà T-34/85 (Model 1944)
 │       ├── kv1.jpg         # Fotografia del tanc pesant Kliment Voroshilov KV-1
 │       └── is2.jpg         # Fotografia del tanc pesant Ióssif Stalin IS-2
+│       └── ...
 └── documentacio/
     ├── enllacos.txt        # Enllaços externs: web publicada, tauler Trello, prototip Figma i vídeo
     └── capturas_w3c/       # Captures de pantalla de la validació W3C (HTML5 i CSS3 sense errors)
