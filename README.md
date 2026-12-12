@@ -1,19 +1,20 @@
-# Красная Сталь
+# Красная Сталь (Krasnaya Stal · Acer Roig)
+
+## Estructura del projecte
+
 ```text
 Pj1_Projecte_Alex_Jurado/
 ├── web/
-│   ├── index.html          # Pàgina d'inici: presentació de la Wiki, models destacats i taula comparativa
-│   ├── fitxes.html         # Enciclopèdia: fitxes tècniques detallades (T-34/85, KV-1, IS-2) i Schema.org
-│   ├── nosaltres.html      # Sobre la Wiki: història del projecte, criteris de rigor i metodologia
-│   ├── aportar.html        # Participació: formulari complet per aportar fitxes + qüestionari de modelistes
-│   ├── privacitat.html     # Text legal: política de privadesa (RGPD/LOPDGDD) i taula de galetes
+│   ├── index.html          # Pàgina d'inici: presentació, models destacats i taula comparativa
+│   ├── cataleg.html        # Enciclopèdia completa dels 23 tancs soviètics i maquetes 1:35
+│   ├── nosaltres.html       # Sobre nosaltres: història, criteris de rigor i metodologia
+│   ├── contacte.html       # Formulari d'aportacions, consultes i qüestionari de modelisme
+│   ├── privadesa.html      # Política de privadesa (RGPD/LOPDGDD) i gestió de galetes
 │   ├── css/
-│   │   └── estils.css      # Full d'estils extern únic, amb disseny responsive, Grid/Flexbox i variables CSS
+│   │   └── styles.css      # Full d'estils extern únic amb disseny adaptable (responsive)
 │   └── img/
-│       ├── t34-85.jpg      # Fotografia del tanc mitjà T-34/85 (Model 1944)
-│       ├── kv1.jpg         # Fotografia del tanc pesant Kliment Voroshilov KV-1
-│       └── is2.jpg         # Fotografia del tanc pesant Ióssif Stalin IS-2
-│       └── ...
+│       ├── hero-tancs.jpeg # Imatge principal de portada
+│       └── tancs/          # Fotografies dels 23 models (tanc-01.jpg a tanc-23.jpg)
 └── documentacio/
     ├── enllacos.txt        # Enllaços externs: web publicada, tauler Trello, prototip Figma i vídeo
-    └── capturas_w3c/       # Captures de pantalla de la validació W3C (HTML5 i CSS3 sense errors)
+    └── capturas_w3c/       # Captures de pantalla de la validació W3C (HTML5 i CSS sense errors)
