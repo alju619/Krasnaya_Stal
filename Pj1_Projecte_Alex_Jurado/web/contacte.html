@@ -1,1 +1,144 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacte i Aportacions | Krasnaya Stal · Acer Roig</title>
+    <meta name="description" content="Formulari per aportar noves fitxes històriques, corregir dades tècniques i consultar l'estat de les maquetes de Krasnaya Stal.">
+    <meta name="keywords" content="contacte Krasnaya Stal, aportar fitxa tancs, consultes maquetes 1:35, formulari enciclopèdia">
+    <meta name="author" content="Krasnaya Stal">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
 
+    <header>
+        <div class="contenidor-header">
+            <a href="index.html" class="logo">
+                <span class="titol-rus">★ КРАСНАЯ СТАЛЬ</span>
+                <span class="subtitol">Krasnaya Stal · Acer Roig</span>
+            </a>
+            <nav aria-label="Navegació principal">
+                <ul>
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="cataleg.html">Enciclopèdia i Maquetes (23)</a></li>
+                    <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contacte.html" class="actiu">Contacte i Aportacions</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Col·laboració Editorial i Consultes Històriques</h1>
+        <p>Aquest espai està obert a historiadors, estudiants i aficionats al modelisme que vulguin aportar noves dades tècniques, suggerir ampliacions de l'enciclopèdia o rebre avís quan les maquetes en construcció estiguin disponibles.</p>
+
+        <section>
+            <h2>1. Proposar una nova fitxa o consulta tècnica</h2>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Dades del col·laborador</legend>
+                    <label for="nom-usuari">Nom o àlies:</label>
+                    <input type="text" id="nom-usuari" name="nom_usuari" maxlength="50" placeholder="Ex: Marc Puig" required>
+                    <br><br>
+
+                    <label for="email-usuari">Correu electrònic:</label>
+                    <input type="email" id="email-usuari" name="email_usuari" placeholder="nom@exemple.cat" required>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Informació del blindat o consulta</legend>
+                    <label for="tipus-aportacio">Tipus de col·laboració:</label>
+                    <select id="tipus-aportacio" name="tipus_aportacio">
+                        <option value="nova-fitxa">Proposta de nou vehicle (Ex: SU-152, ISU-152, T-10M)</option>
+                        <option value="ampliacio">Ampliació de dades d'una de les 23 fitxes</option>
+                        <option value="avis-maqueta">Avís de finalització de maqueta en construcció (1:35)</option>
+                        <option value="dubte-historic">Consulta històrica o tècnica</option>
+                    </select>
+                    <br><br>
+
+                    <label for="model-referencia">Nom del model:</label>
+                    <input type="text" id="model-referencia" name="model_referencia" placeholder="Ex: 13. T-34/85 o ISU-152" required>
+                    <br><br>
+
+                    <label for="any-model">Any d'entrada en servei:</label>
+                    <input type="number" id="any-model" name="any_model" min="1917" max="1991" value="1944">
+                    <br><br>
+
+                    <label for="enllac-font">URL de la font bibliogràfica o arxiu:</label>
+                    <input type="url" id="enllac-font" name="enllac_font" placeholder="https://exemple.org/document">
+                    <br><br>
+
+                    <label for="missatge-detall">Descripció tècnica i historial:</label>
+                    <br>
+                    <textarea id="missatge-detall" name="missatge_detall" rows="5" cols="50" required></textarea>
+                    <br><br>
+
+                    <input type="checkbox" id="consentiment-rgpd" name="consentiment_rgpd" value="acceptat" required>
+                    <label for="consentiment-rgpd">He llegit i accepto la <a href="privadesa.html">Política de Privadesa</a> i dono el meu consentiment explícit per al tractament de les meves dades personals.</label>
+                </fieldset>
+
+                <br>
+                <input type="submit" value="Enviar aportació">
+                <input type="reset" value="Esborrar camps">
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>2. Qüestionari per a aficionats a la història i el modelisme</h2>
+            <p>Ajuda'ns a decidir quines referències visuals i esquemes històrics afegim a les properes actualitzacions de l'enciclopèdia.</p>
+
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Preferències de contingut</legend>
+
+                    <p>Quina etapa històrica t'interessa més consultar?</p>
+                    <input type="radio" id="etapa-entreguerres" name="etapa" value="entreguerres" required>
+                    <label for="etapa-entreguerres">1917 – 1939 (Període d'Entreguerres)</label>
+                    <br>
+                    <input type="radio" id="etapa-ww2" name="etapa" value="gran-guerra-patria" required>
+                    <label for="etapa-ww2">1939 – 1945 (Gran Guerra Pàtria)</label>
+                    <br>
+                    <input type="radio" id="etapa-guerra-freda" name="etapa" value="guerra-freda" required>
+                    <label for="etapa-guerra-freda">1946 – 1991 (Guerra Freda)</label>
+
+                    <p>Quina documentació complementària t'agradaria veure a cada fitxa?</p>
+                    <input type="checkbox" id="doc-camuflatge" name="doc_camuflatge" value="camuflatge">
+                    <label for="doc-camuflatge">Esquemes de camuflatge hivernal i codis de pintura</label>
+                    <br>
+                    <input type="checkbox" id="doc-planols" name="doc_planols" value="planols">
+                    <label for="doc-planols">Plànols de blindatge inclinat i seccions interiors</label>
+                    <br>
+                    <input type="checkbox" id="doc-variants" name="doc_variants" value="variants">
+                    <label for="doc-variants">Diferències detallades entre fàbriques de producció</label>
+                    <br><br>
+
+                    <label for="codi-registre">Codi de sessió de l'enquesta:</label>
+                    <input type="text" id="codi-registre" name="codi_registre" value="ENC-KS-2026" readonly>
+                    <br><br>
+
+                    <input type="checkbox" id="consentiment-enquesta" name="consentiment_enquesta" value="acceptat" required>
+                    <label for="consentiment-enquesta">Accepto la <a href="privadesa.html">Política de Privadesa</a> per a l'enviament estadístic d'aquesta enquesta.</label>
+                </fieldset>
+
+                <br>
+                <button type="submit">Enviar respostes</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenidor-footer">
+            <p>© 2026 Krasnaya Stal (Acer Roig) - Enciclopèdia Històrica · Projecte educatiu Mòdul 0373.</p>
+            <ul>
+                <li><a href="privadesa.html">Política de Privadesa i Galetes</a></li>
+                <li><a href="contacte.html">Contacte i Aportacions</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
